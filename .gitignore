@@ -1,8 +1,9 @@
 *.obj
 *.dll
 *.exe
+xamandroidsupportdesign*
+bin
 obj
 Debug
 Release
-Components
 packages
